@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spider-X Voyage - Movie Streaming</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Loading Animation -->
+    <div class="loading-container" id="loadingContainer">
+        <div class="loading-content">
+            <div class="spider-loader">
+                <div class="web"></div>
+                <div class="spider"></div>
+            </div>
+            <p class="loading-text">SPIDER-X VOYAGE</p>
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Container -->
+    <div class="main-container" id="mainContainer">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <span class="spider-icon">🕷️</span>
+                    <span class="logo-text">SPIDER-X</span>
+                </div>
+            </div>
+
+            <nav class="sidebar-nav">
+                <ul>
+                    <li><a href="#" class="nav-item active" data-section="home">
+                        <span class="nav-icon">🏠</span>
+                        <span>Home</span>
+                    </a></li>
+                    <li><a href="#" class="nav-item" data-section="trending">
+                        <span class="nav-icon">🔥</span>
+                        <span>Trending</span>
+                    </a></li>
+                    <li><a href="#" class="nav-item" data-section="action">
+                        <span class="nav-icon">⚡</span>
+                        <span>Action</span>
+                    </a></li>
+                    <li><a href="#" class="nav-item" data-section="thriller">
+                        <span class="nav-icon">😱</span>
+                        <span>Thriller</span>
+                    </a></li>
+                    <li><a href="#" class="nav-item" data-section="scifi">
+                        <span class="nav-icon">🚀</span>
+                        <span>Sci-Fi</span>
+                    </a></li>
+                    <li><a href="#" class="nav-item" data-section="comedy">
+                        <span class="nav-icon">😂</span>
+                        <span>Comedy</span>
+                    </a></li>
+                </ul>
+            </nav>
+
+            <div class="sidebar-footer">
+                <div class="user-section">
+                    <div class="user-avatar">👤</div>
+                    <div class="user-info">
+                        <p class="user-name">Ben</p>
+                        <p class="user-status">Premium</p>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="content-header">
+                <div class="search-container">
+                    <input type="text" id="searchInput" placeholder="Search movies, series...">
+                    <span class="search-icon">🔍</span>
+                </div>
+                <div class="header-actions">
+                    <button class="btn-notification">🔔</button>
+                    <button class="btn-settings">⚙️</button>
+                </div>
+            </header>
+
+            <!-- Content Sections -->
+            <div class="content-section">
+                <!-- Hero Banner -->
+                <section class="hero-banner" id="home">
+                    <div class="hero-content">
+                        <h1 class="hero-title" id="heroTitle">Ultimate Spider-Verse</h1>
+                        <p class="hero-subtitle" id="heroSubtitle">Experience the extraordinary journey across dimensions</p>
+                        <div class="hero-buttons">
+                            <button class="btn btn-primary">▶ Play Now</button>
+                            <button class="btn btn-secondary">+ Add to List</button>
+                        </div>
+                    </div>
+                    <div class="hero-gradient"></div>
+                </section>
+
+                <!-- Movies Grid -->
+                <section class="section-container">
+                    <h2 class="section-title">Trending Now</h2>
+                    <div class="movies-grid" id="trending">
+                        <div class="loading-skeleton"></div>
+                        <div class="loading-skeleton"></div>
+                        <div class="loading-skeleton"></div>
+                        <div class="loading-skeleton"></div>
+                    </div>
+                </section>
+
+                <!-- Action Movies -->
+                <section class="section-container">
+                    <h2 class="section-title">Action Packed</h2>
+                    <div class="movies-grid" id="action">
+                        <div class="loading-skeleton"></div>
+                        <div class="loading-skeleton"></div>
+                        <div class="loading-skeleton"></div>
+                        <div class="loading-skeleton"></div>
+                    </div>
+                </section>
+
+                <!-- Thriller Movies -->
+                <section class="section-container">
+                    <h2 class="section-title">Heart-Pounding Thrillers</h2>
+                    <div class="movies-grid" id="thriller">
+                        <div class="loading-skeleton"></div>
+                        <div class="loading-skeleton"></div>
+                        <div class="loading-skeleton"></div>
+                        <div class="loading-skeleton"></div>
+                    </div>
+                </section>
+
+                <!-- Sci-Fi Movies -->
+                <section class="section-container">
+                    <h2 class="section-title">Sci-Fi Universe</h2>
+                    <div class="movies-grid" id="scifi">
+                        <div class="loading-skeleton"></div>
+                        <div class="loading-skeleton"></div>
+                        <div class="loading-skeleton"></div>
+                        <div class="loading-skeleton"></div>
+                    </div>
+                </section>
+
+                <!-- Comedy Movies -->
+                <section class="section-container">
+                    <h2 class="section-title">Laugh Out Loud</h2>
+                    <div class="movies-grid" id="comedy">
+                        <div class="loading-skeleton"></div>
+                        <div class="loading-skeleton"></div>
+                        <div class="loading-skeleton"></div>
+                        <div class="loading-skeleton"></div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
